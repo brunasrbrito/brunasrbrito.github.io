@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build:css": "sass assets/styles/main.scss assets/styles/main.min.css --style=compressed",
+    "watch:css": "sass --watch assets/styles/main.scss assets/styles/main.min.css --style=compressed"
   },
   "repository": {
     "type": "git",

@@ -1,49 +1,82 @@
 .section {
-  padding: clamp(60px, 8vw, 100px) clamp(20px, 6vw, 80px);
-  border-bottom: 1px solid var(--clr-border);
-  opacity: 0;
-  transform: translateY(24px);
-  transition:
-    opacity var(--transition-slow),
-    transform var(--transition-slow);
-  will-change: opacity, transform;
+  --section-color: var(--clr-accent);
+  padding: 56px 0;
+  border-top: 1px solid var(--clr-rule);
+
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.7rem;
+    line-height: 1.2;
+    margin-bottom: 28px;
+  }
+
+  // Bloco de cor curto acima de cada título; a cor muda por seção.
+  h2::before {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 6px;
+    margin-bottom: 14px;
+    background-color: var(--section-color);
+  }
 }
 
-.section.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+#experience {
+  --section-color: var(--clr-accent);
+}
+#projects {
+  --section-color: var(--clr-sun);
+}
+#studies {
+  --section-color: var(--clr-sky);
+}
+#resume {
+  --section-color: var(--clr-moss);
+}
+#about {
+  --section-color: var(--clr-plum);
 }
 
-.section-kicker {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--clr-accent);
-  margin-bottom: 8px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.section-kicker::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background-color: var(--clr-border);
-}
-
-.section-title {
-  font-family: var(--font-display);
-  font-size: clamp(1.8rem, 3vw, 2.4rem);
-  font-weight: 700;
-  color: var(--clr-white);
-  line-height: 1.15;
-  margin-bottom: 14px;
-}
-.section-sub {
+.section-note {
   color: var(--clr-muted);
   font-size: 0.95rem;
-  max-width: 560px;
-  margin-bottom: 48px;
+  margin: -12px 0 28px;
+}
+
+.group-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--clr-muted);
+  margin: 36px 0 14px;
+}
+
+.notice {
+  margin: -8px 0 36px;
+  padding: 14px 18px;
+  border-left: 4px solid var(--clr-sun);
+  background-color: color-mix(in srgb, var(--clr-sun) 16%, transparent);
+  font-size: 0.93rem;
+
+  p + p {
+    margin-top: 6px;
+    color: var(--clr-muted);
+  }
+}
+
+.section h2 + .group-title,
+.notice + .group-title,
+.section-note + .group-title {
+  margin-top: 0;
+}
+
+.muted {
+  color: var(--clr-muted);
+}
+
+::selection {
+  background-color: var(--clr-sun);
+  color: #1f2421;
 }

@@ -3,888 +3,377 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bruna Brito — Desenvolvedora Web &amp; UX/UI</title>
-    <link rel="icon" href="assets/images/favicon.png" type="image/x-icon" />
-    <meta name="theme-color" content="#e3604d" />
+    <title>Bruna Brito — Desenvolvedora web</title>
+    <link rel="icon" href="assets/images/favicon.png" type="image/png" />
+    <meta name="theme-color" content="#f6f4ef" />
     <meta
       name="description"
-      content="Desenvolvedora Full Stack especializada em front-end. Veja meus projetos"
-    />
-    <meta
-      name="keywords"
-      content="desenvolvedora web, front-end, full stack, UX/UI, portfólio, programação"
+      content="Bruna Brito, desenvolvedora web desde 2012. Experiência, projetos e formação."
     />
     <meta name="author" content="Bruna Brito" />
-    <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://brunasrbrito.github.io" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link
-      href="assets/plugins/bootstrap-5.3.8/css/bootstrap.min.css"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap"
       rel="stylesheet"
     />
     <link href="assets/styles/main.min.css" rel="stylesheet" />
   </head>
   <body>
-    <!-- MOBILE OVERLAY -->
-    <div class="mob-overlay" id="mob-overlay" aria-hidden="true"></div>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <!-- MOBILE TOGGLE -->
-    <button
-      class="mob-toggle"
-      id="mob-toggle"
-      aria-label="Abrir menu"
-      aria-expanded="false"
-      aria-controls="sidebar"
-    >
-      <span class="mob-toggle-bar"></span>
-      <span class="mob-toggle-bar"></span>
-      <span class="mob-toggle-bar"></span>
-    </button>
+    <header class="sidebar">
+      <img
+        class="sidebar-photo"
+        src="assets/images/eu.png"
+        alt="Foto de Bruna Brito"
+        width="72"
+        height="72"
+      />
+      <p class="sidebar-name">Bruna Brito</p>
+      <p class="sidebar-role">Desenvolvedora web</p>
 
-    <!-- SIDEBAR -->
-    <aside
-      class="sidebar"
-      id="sidebar"
-      role="navigation"
-      aria-label="Menu lateral"
-    >
-      <div class="sidebar-avatar">
-        <img src="assets/images/eu.png" alt="Foto de Bruna Brito" />
-      </div>
-      <div class="sidebar-name">Bruna <em>Brito</em></div>
-      <div class="sidebar-role">Dev Web &amp; UX/UI</div>
-
-      <div class="sidebar-divider"></div>
-
-      <nav class="sidebar-nav">
-        <ul class="sidebar-nav-list">
-          <li>
-            <a href="#home" class="sidebar-nav-link is-active">
-              <span class="sidebar-nav-icon"
-                ><i class="fa-solid fa-house"></i
-              ></span>
-              Início
-            </a>
-          </li>
-          <li>
-            <a href="#about" class="sidebar-nav-link">
-              <span class="sidebar-nav-icon"
-                ><i class="fa-solid fa-user"></i
-              ></span>
-              Sobre
-            </a>
-          </li>
-          <li>
-            <a href="#experience" class="sidebar-nav-link">
-              <span class="sidebar-nav-icon"
-                ><i class="fa-solid fa-briefcase"></i
-              ></span>
-              Experiência
-            </a>
-          </li>
-          <li>
-            <a href="#projects" class="sidebar-nav-link">
-              <span class="sidebar-nav-icon"
-                ><i class="fa-solid fa-rocket"></i
-              ></span>
-              Projetos
-            </a>
-          </li>
-          <li>
-            <a href="#studies" class="sidebar-nav-link">
-              <span class="sidebar-nav-icon"
-                ><i class="fa-solid fa-flask"></i
-              ></span>
-              Estudos
-            </a>
-          </li>
-          <li>
-            <a href="#resume" class="sidebar-nav-link">
-              <span class="sidebar-nav-icon"
-                ><i class="fa-solid fa-graduation-cap"></i
-              ></span>
-              Formação
-            </a>
-          </li>
-        </ul>
+      <nav class="sidebar-nav" aria-label="Seções">
+        <a href="#experience">Experiência</a>
+        <a href="#projects">Projetos</a>
+        <a href="#studies">Estudos</a>
+        <a href="#resume">Formação</a>
+        <a href="#about">Ferramentas</a>
       </nav>
 
-      <div class="sidebar-social">
-        <a
-          class="social-btn"
-          href="https://www.linkedin.com/in/brunasrbrito/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="LinkedIn"
-          data-bs-toggle="tooltip"
-          data-bs-placement="top"
-          title="LinkedIn"
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
-            />
-          </svg>
-        </a>
-        <a
-          class="social-btn"
-          href="https://github.com/brunasrbrito"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="GitHub"
-          data-bs-toggle="tooltip"
-          data-bs-placement="top"
-          title="GitHub"
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-            />
-          </svg>
-        </a>
-        <a
-          class="social-btn"
-          href="mailto:brunasrbrito@gmail.com"
-          aria-label="Enviar e-mail"
-          data-bs-toggle="tooltip"
-          data-bs-placement="top"
-          title="Email"
-        >
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"
-            />
-          </svg>
-        </a>
-      </div>
-    </aside>
-
-    <!-- MAIN -->
-    <main class="main">
-      <!-- HOME -->
-      <section class="section" id="home">
-        <div class="home-blob home-blob--1" aria-hidden="true"></div>
-        <div class="home-blob home-blob--2" aria-hidden="true"></div>
-
-        <h1 class="home-title">
-          Olá, sou <em>Bruna</em><br />
-          <span class="home-title-line2">Desenvolvedora Web &amp; UX/UI</span>
-        </h1>
-
-        <p class="home-desc">
-          Desenvolvedora full stack com mais de 13 anos de experiência em
-          desenvolvimento web, apaixonada por criar interfaces funcionais,
-          acessíveis e visualmente refinadas. Atualmente aprofundando
-          conhecimentos em Engenharia de Dados e IA.
-        </p>
-
-        <!-- Badges -->
-        <div class="home-badges">
-          <span class="badge-tech">Full Stack</span>
-          <span class="badge-tech">HTML</span>
-          <span class="badge-tech">CSS &middot; Sass</span>
-          <span class="badge-tech">UX / UI</span>
-          <span class="badge-tech">PHP &middot; Laravel</span>
-          <span class="badge-tech">JavaScript &middot; Next.Js</span>
-          <span class="badge-tech">MBA &middot; Dados &amp; IA</span>
-          <span class="badge-tech">Scrum Foundation&trade;</span>
-        </div>
-
-        <div class="home-cta">
-          <a
-            class="btn-brand"
-            href="assets/CURRICULUM - Bruna S R Brito.pdf"
-            target="_blank"
+      <ul class="sidebar-contact">
+        <li>
+          <a href="mailto:brunasrbrito@gmail.com">brunasrbrito@gmail.com</a>
+        </li>
+        <li>
+          <a href="https://github.com/brunasrbrito" rel="noopener">GitHub</a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/brunasrbrito/" rel="noopener"
+            >LinkedIn</a
           >
-            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
-            Baixar currículo
-          </a>
-          <a class="btn-outline-brand" href="#experience">
-            Ver experiência &nbsp;<i
-              class="fa-solid fa-arrow-right-long"
-              aria-hidden="true"
-            ></i>
-          </a>
-        </div>
-      </section>
+        </li>
+      </ul>
+    </header>
 
-      <!-- SOBRE -->
-      <section class="section" id="about">
-        <p class="section-kicker">sobre mim</p>
-        <h2 class="section-title">Quem sou eu</h2>
-        <p class="section-sub">
-          Trabalho com desenvolvimento web desde 2012, sempre buscando unir
-          qualidade técnica com uma boa experiência de uso.
+    <main class="main" id="conteudo">
+      <section class="intro" id="home">
+        <h1>Bruna Brito<span>.</span></h1>
+        <p class="intro-lead">
+          Trabalho com desenvolvimento web <mark>desde 2012</mark>, quase sempre no
+          front-end. Desde 2016 estou na Applied Scientific Methods (ASM), hoje
+          como <mark>Analista de Sistemas III</mark>, cuidando de aplicações web, integrações
+          com APIs REST e do tema WordPress do site institucional.
         </p>
-
-        <div class="info-card">
-          <div class="info-card-label">Stack principal</div>
-          <div class="row g-3 mt-2">
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-solid fa-globe"></i>
-                </div>
-                <div class="tech-item-name">HTML / CSS</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-brands fa-js"></i>
-                </div>
-                <div class="tech-item-name">JavaScript</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-brands fa-bootstrap"></i>
-                </div>
-                <div class="tech-item-name">Bootstrap</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-brands fa-sass"></i>
-                </div>
-                <div class="tech-item-name">SCSS</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-brands fa-php"></i>
-                </div>
-                <div class="tech-item-name">PHP &middot; Laravel</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-solid fa-database"></i>
-                </div>
-                <div class="tech-item-name">MySQL</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-solid fa-table"></i>
-                </div>
-                <div class="tech-item-name">DataTables</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-solid fa-chart-line"></i>
-                </div>
-                <div class="tech-item-name">Google Charts</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-solid fa-plug"></i>
-                </div>
-                <div class="tech-item-name">REST APIs</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-brands fa-wordpress"></i>
-                </div>
-                <div class="tech-item-name">WordPress</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-brands fa-react"></i>
-                </div>
-                <div class="tech-item-name">Next.js</div>
-              </div>
-            </div>
-            <div class="col-6 col-sm-4 col-md-3 col-xl-2">
-              <div class="tech-item">
-                <div class="tech-item-icon">
-                  <i class="fa-solid fa-server"></i>
-                </div>
-                <div class="tech-item-name">NestJS</div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <p>
+          Em paralelo, curso Engenharia da Computação na UNIVESP e um MBA em
+          Engenharia e Arquitetura de Dados com IA na XP Educação.
+        </p>
+        <p class="intro-links">
+          <a class="btn" href="assets/CURRICULUM - Bruna S R Brito.pdf">Currículo (PDF)</a>
+          <a href="mailto:brunasrbrito@gmail.com">E-mail</a>
+          <a href="https://github.com/brunasrbrito" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/brunasrbrito/" rel="noopener"
+            >LinkedIn</a
+          >
+        </p>
       </section>
 
-      <!-- EXPERIÊNCIAS -->
       <section class="section" id="experience">
-        <p class="section-kicker">trajetória</p>
-        <h2 class="section-title">Experiência profissional</h2>
-        <p class="section-sub">
-          Mais de 13 anos construindo produtos web em diferentes contextos e
-          empresas.
-        </p>
+        <h2>Experiência</h2>
 
-        <div class="exp-timeline">
-          <!-- ASM -->
-          <div class="exp-item">
-            <div
-              class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-2"
-            >
-              <div>
-                <div class="exp-role">Analista de Sistemas</div>
-                <div class="exp-company">Applied Scientific Methods (ASM)</div>
-              </div>
-              <span class="exp-period"
-                >11/2016 &minus; Atual &middot; Remoto</span
-              >
-            </div>
-
-            <div class="exp-progression">
-              <div class="prog-step prog-step--past">
-                <div class="prog-dot">I</div>
-                <div class="prog-info">
-                  <div class="prog-label">Analista<br />Sistemas I</div>
-                  <div class="prog-year">11/2016</div>
-                </div>
-              </div>
-              <div class="prog-step prog-step--past">
-                <div class="prog-dot">II</div>
-                <div class="prog-info">
-                  <div class="prog-label">Analista<br />Sistemas II</div>
-                  <div class="prog-year">05/2017</div>
-                </div>
-              </div>
-              <div class="prog-step prog-step--current">
-                <div class="prog-dot">III</div>
-                <div class="prog-info">
-                  <div class="prog-label">Analista<br />Sistemas III</div>
-                  <div class="prog-year">06/2025 &middot; atual</div>
-                </div>
-              </div>
-            </div>
-
-            <ul class="exp-bullets">
+        <article class="entry entry--current">
+          <p class="entry-when">
+            nov 2016 – hoje<br /><span>remoto</span>
+          </p>
+          <div>
+            <h3>Analista de Sistemas · ASM (Applied Scientific Methods)</h3>
+            <p class="entry-steps">
+              Analista I (2016) → II (2017) → III (2025)
+            </p>
+            <ul>
               <li>
-                Desenvolvimento, manutenção e melhoria de aplicações web (HTML,
-                SCSS, JavaScript, Bootstrap, Materialize)
+                Desenvolvimento e manutenção de aplicações web com HTML, SCSS,
+                JavaScript, Bootstrap e Materialize.
               </li>
-              <li>Consumo e integração com APIs REST</li>
+              <li>Integração com APIs REST.</li>
               <li>
-                Criação de tabelas dinâmicas com DataTables e visualizações com
-                Google Charts
+                Tabelas dinâmicas com DataTables e gráficos com Google Charts.
               </li>
-              <li>Apoio ao backend com PHP (Laravel) e banco de dados MySQL</li>
+              <li>Apoio no back-end com PHP (Laravel) e MySQL.</li>
+              <li>Criação e manutenção do tema WordPress do site da empresa.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="entry-when">
+            mai – out 2016<br /><span>Cachoeira Paulista, SP</span>
+          </p>
+          <div>
+            <h3>Web Designer · Fundação João Paulo II</h3>
+            <ul>
               <li>
-                Manutenção e criação do tema do portal institucional (WordPress)
+                Front-end em WordPress, HTML, Less e JavaScript, com atenção a
+                responsividade.
+              </li>
+              <li>Customização de temas e funcionalidades do WordPress.</li>
+              <li>Manutenção de aplicações em CakePHP.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="entry-when">
+            ago 2012 – dez 2015<br /><span>Guaratinguetá, SP</span>
+          </p>
+          <div>
+            <h3>Programadora de Interface · EXLA</h3>
+            <ul>
+              <li>Interfaces web em HTML, CSS e JavaScript.</li>
+              <li>
+                Componentes com Kendo UI e adaptação de temas do ThemeForest.
               </li>
             </ul>
           </div>
+        </article>
 
-          <!-- FJPII -->
-          <div class="exp-item">
-            <div
-              class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-2"
-            >
-              <div>
-                <div class="exp-role">Web Designer</div>
-                <div class="exp-company">Fundação João Paulo II (FJPII)</div>
-              </div>
-              <span class="exp-period"
-                >05/2016 &minus; 10/2016 &middot; Cachoeira Paulista &minus;
-                SP</span
-              >
-            </div>
-            <ul class="exp-bullets">
+        <article class="entry">
+          <p class="entry-when">
+            ago 2010 – mar 2011<br /><span>Cachoeira Paulista, SP</span>
+          </p>
+          <div>
+            <h3>Estágio em Informática · INPE</h3>
+            <ul>
               <li>
-                Desenvolvimento front-end com WordPress, HTML, Less e
-                JavaScript, com foco em responsividade e UX
-              </li>
-              <li>Customização de temas e funcionalidades WordPress</li>
-              <li>Manutenção de aplicações com CakePHP</li>
-            </ul>
-          </div>
-
-          <!-- EXLA -->
-          <div class="exp-item">
-            <div
-              class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-2"
-            >
-              <div>
-                <div class="exp-role">Programadora de Interface</div>
-                <div class="exp-company">EXLA</div>
-              </div>
-              <span class="exp-period"
-                >08/2012 &minus; 12/2015 &middot; Guaratinguetá &minus; SP</span
-              >
-            </div>
-            <ul class="exp-bullets">
-              <li>
-                Desenvolvimento de interfaces web com HTML, CSS e JavaScript,
-                com foco em usabilidade e responsividade
-              </li>
-              <li>
-                Construção de componentes com Kendo UI e customização de temas
-                do ThemeForest
+                Suporte técnico e desenvolvimento de um sistema interno em Java
+                Web com MySQL.
               </li>
             </ul>
           </div>
-
-          <!-- INPE -->
-          <div class="exp-item">
-            <div
-              class="d-flex flex-wrap justify-content-between align-items-start gap-3 mb-2"
-            >
-              <div>
-                <div class="exp-role">Estágio em Informática</div>
-                <div class="exp-company">
-                  INPE — Instituto Nacional de Pesquisas Espaciais
-                </div>
-              </div>
-              <span class="exp-period"
-                >08/2010 &minus; 03/2011 &middot; Cachoeira Paulista &minus;
-                SP</span
-              >
-            </div>
-            <ul class="exp-bullets">
-              <li>
-                Suporte técnico e desenvolvimento de sistema interno com Java
-                Web e MySQL
-              </li>
-            </ul>
-          </div>
-        </div>
+        </article>
       </section>
 
-      <!-- PROJETOS -->
       <section class="section" id="projects">
-        <p class="section-kicker">portfólio</p>
-        <h2 class="section-title">Projetos</h2>
-        <p class="section-sub">
-          Seleção de projetos desenvolvidos ao longo da carreira.
-        </p>
-
-        <div class="proj-filters" role="group" aria-label="Filtrar projetos">
-          <button class="filter-btn is-active" data-filter="all">Todos</button>
-          <button class="filter-btn" data-filter="Sistema">Sistemas</button>
-          <button class="filter-btn" data-filter="Website">Websites</button>
-          <button class="filter-btn" data-filter="Evento">Eventos</button>
-          <button class="filter-btn" data-filter="CRM">CRM</button>
-          <button class="filter-btn" data-filter="Mobile">Mobile</button>
+        <h2>Projetos</h2>
+        <div class="notice" role="note">
+          <p>
+            <strong>Nem tudo está aqui.</strong> Alguns projetos ficaram de fora
+            para preservar a privacidade dos clientes.
+          </p>
+          <p>
+            Dos listados, boa parte não está mais no ar: eram temporários,
+            foram retirados pelos clientes ou são de uso interno.
+          </p>
         </div>
 
-        <div class="row g-3" id="proj-grid">
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Sistema">
-            <div class="proj-card">
-              <span class="proj-tag">Sistema</span>
-              <div class="proj-name">GestaoSW</div>
-              <div class="proj-company">Autônomo</div>
-              <div class="proj-desc">
-                Sistema de gestão documental integrado ao controle de cursos e
-                treinamentos.
-              </div>
-            </div>
-          </div>
+        <h3 class="group-title">Freelance</h3>
+        <ul class="projects">
+          <li>
+            <strong>GestaoSW</strong> <span class="kind kind--sistema">sistema</span>
+            <p>Gestão de documentos integrada ao controle de cursos e treinamentos.</p>
+          </li>
+          <li>
+            <strong>Osys</strong> <span class="kind kind--sistema">sistema</span>
+            <p>Controle de ordens de serviço.</p>
+          </li>
+          <li>
+            <strong>Encontro Internacional Penedo Riders</strong>
+            <span class="kind kind--evento">site de evento</span>
+            <p>Sites da 6ª e da 7ª edição, com as informações para quem ia participar.</p>
+          </li>
+          <li>
+            <strong>Penedo Riders</strong> <span class="kind kind--site">site</span>
+            <p>Site oficial do grupo.</p>
+          </li>
+          <li>
+            <strong>GilsonTur</strong> <span class="kind kind--site">site</span>
+            <p>Agência de turismo: apresentação dos destinos e contato com clientes.</p>
+          </li>
+          <li>
+            <strong>Safety World</strong> <span class="kind kind--site">site</span>
+            <p>Reformulação do site institucional.</p>
+          </li>
+          <li>
+            <strong>Blutee</strong> <span class="kind kind--site">site</span>
+            <p>Site institucional.</p>
+          </li>
+        </ul>
 
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Sistema">
-            <div class="proj-card">
-              <span class="proj-tag">Sistema</span>
-              <div class="proj-name">Osys</div>
-              <div class="proj-company">Autônomo</div>
-              <div class="proj-desc">
-                Sistema para gerenciamento e controle de ordens de serviço.
-              </div>
-            </div>
-          </div>
+        <h3 class="group-title">Na ASM</h3>
+        <ul class="projects">
+          <li>
+            <strong>Hypne</strong> <span class="kind kind--site">site</span>
+            <p>Manutenção e melhorias contínuas.</p>
+          </li>
+          <li>
+            <strong>Macro Engenharia</strong> <span class="kind kind--site">site</span>
+            <p>Site institucional.</p>
+          </li>
+        </ul>
 
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Website">
-            <div class="proj-card">
-              <span class="proj-tag">Website</span>
-              <div class="proj-name">GilsonTur</div>
-              <div class="proj-company">Autônomo</div>
-              <div class="proj-desc">
-                Website para agência de turismo com foco em apresentação de
-                destinos e captação de clientes.
-              </div>
-            </div>
-          </div>
+        <h3 class="group-title">Na EXLA</h3>
+        <ul class="projects">
+          <li>
+            <strong>TOT — Administração Escolar</strong>
+            <span class="kind kind--sistema">sistema</span>
+            <p>Acompanhamento da vida escolar dos alunos da rede municipal.</p>
+          </li>
+          <li>
+            <strong>TOT Mobile</strong> <span class="kind kind--app">app</span>
+            <p>Reúne serviços e informações da prefeitura para o munícipe.</p>
+          </li>
+          <li>
+            <strong>Leasing</strong> <span class="kind kind--sistema">sistema</span>
+            <p>Arrecadação de leasing, com controle financeiro e de contratos.</p>
+          </li>
+          <li>
+            <strong>CRM Lance</strong> <span class="kind kind--crm">CRM</span>
+            <p>CRM sob medida para clientes e processo comercial.</p>
+          </li>
+          <li>
+            <strong>Site da EXLA</strong> <span class="kind kind--site">site</span>
+            <p>Site institucional da empresa.</p>
+          </li>
+        </ul>
 
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Website">
-            <div class="proj-card">
-              <span class="proj-tag">Website</span>
-              <div class="proj-name">Penedo Riders</div>
-              <div class="proj-company">Autônomo</div>
-              <div class="proj-desc">
-                Desenvolvimento do site oficial do grupo Penedo Riders.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Evento">
-            <div class="proj-card">
-              <span class="proj-tag">Evento</span>
-              <div class="proj-name">
-                6º Encontro Internacional Penedo Riders
-              </div>
-              <div class="proj-company">Autônomo</div>
-              <div class="proj-desc">
-                Website do 6º Encontro Internacional, focado na divulgação e
-                centralização de informações para participantes.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Evento">
-            <div class="proj-card">
-              <span class="proj-tag">Evento</span>
-              <div class="proj-name">
-                7º Encontro Internacional Penedo Riders
-              </div>
-              <div class="proj-company">Autônomo</div>
-              <div class="proj-desc">
-                Website do 7º Encontro Internacional, focado na divulgação e
-                centralização de informações para participantes.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Website">
-            <div class="proj-card">
-              <span class="proj-tag">Website</span>
-              <div class="proj-name">Site da EXLA</div>
-              <div class="proj-company">EXLA — Software Estratégico</div>
-              <div class="proj-desc">
-                Website institucional com foco na apresentação de serviços e
-                presença digital.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Sistema">
-            <div class="proj-card">
-              <span class="proj-tag">Sistema</span>
-              <div class="proj-name">Leasing</div>
-              <div class="proj-company">EXLA — Software Estratégico</div>
-              <div class="proj-desc">
-                Sistema de gestão de arrecadação de leasing com controle
-                financeiro e acompanhamento de contratos.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="CRM">
-            <div class="proj-card">
-              <span class="proj-tag">CRM</span>
-              <div class="proj-name">CRM — Lance</div>
-              <div class="proj-company">EXLA — Software Estratégico</div>
-              <div class="proj-desc">
-                Sistema CRM customizado para gestão de clientes e processos
-                comerciais.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Sistema">
-            <div class="proj-card">
-              <span class="proj-tag">Sistema</span>
-              <div class="proj-name">TOT — Administração Escolar</div>
-              <div class="proj-company">EXLA — Software Estratégico</div>
-              <div class="proj-desc">
-                Sistema de gestão da vida escolar do munícipe com acompanhamento
-                da trajetória acadêmica.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Mobile">
-            <div class="proj-card">
-              <span class="proj-tag">Mobile</span>
-              <div class="proj-name">TOT — Mobile</div>
-              <div class="proj-company">EXLA — Software Estratégico</div>
-              <div class="proj-desc">
-                Aplicação mobile para gestão da vida do munícipe, centralizando
-                serviços e informações.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Website">
-            <div class="proj-card">
-              <span class="proj-tag">Website</span>
-              <div class="proj-name">Hypne</div>
-              <div class="proj-company">Applied Scientific Methods</div>
-              <div class="proj-desc">
-                Manutenção evolutiva do website com implementação de melhorias
-                contínuas.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Website">
-            <div class="proj-card">
-              <span class="proj-tag">Website</span>
-              <div class="proj-name">Macro Engenharia</div>
-              <div class="proj-company">Applied Scientific Methods</div>
-              <div class="proj-desc">
-                Website institucional com foco em apresentação de serviços e
-                presença digital.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Website">
-            <div class="proj-card">
-              <span class="proj-tag">Website</span>
-              <div class="proj-name">Safety World</div>
-              <div class="proj-company">Autônomo</div>
-              <div class="proj-desc">
-                Reformulação de website institucional com foco em modernização e
-                usabilidade.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Website">
-            <div class="proj-card">
-              <span class="proj-tag">Website</span>
-              <div class="proj-name">
-                Website do Artista &middot; Canção Nova
-              </div>
-              <div class="proj-company">Fundação João Paulo II</div>
-              <div class="proj-desc">
-                Reformulação da página de artistas com foco em usabilidade e
-                organização de conteúdo.
-              </div>
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-4" data-type="Website">
-            <div class="proj-card">
-              <span class="proj-tag">Website</span>
-              <div class="proj-name">Blutee</div>
-              <div class="proj-company">Autônomo</div>
-              <div class="proj-desc">
-                Website institucional com foco em apresentação de serviços e
-                presença digital.
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <p class="proj-notice">
-          Alguns projetos não estão mais disponíveis online por terem sido
-          temporários, removidos pelos responsáveis ou por questões de
-          privacidade.
-        </p>
+        <h3 class="group-title">Na Fundação João Paulo II</h3>
+        <ul class="projects">
+          <li>
+            <strong>Website do Artista · Canção Nova</strong>
+            <span class="kind kind--site">site</span>
+            <p>Reformulação das páginas de artistas e reorganização do conteúdo.</p>
+          </li>
+        </ul>
       </section>
 
-      <!-- ESTUDOS -->
       <section class="section" id="studies">
-        <p class="section-kicker">laboratório</p>
-        <h2 class="section-title">Estudos &amp; Experimentações</h2>
-        <p class="section-sub">
-          Projetos pessoais desenvolvidos para praticar novas tecnologias.
-        </p>
-
-        <div class="row g-3">
-          <div class="col-12 col-sm-6 col-lg-4">
-            <div class="study-card">
-              <span class="study-tag">Sistema</span>
-              <div class="study-name">Sigma</div>
-              <div class="study-desc">
-                Sistema de gerenciamento para madeireira como projeto de estudo,
-                focado na organização de processos e controle operacional.
-              </div>
-              <div class="study-techs">
-                <span class="study-pill">Next.js</span>
-                <span class="study-pill">NestJS</span>
-                <span class="study-pill">MySQL</span>
-              </div>
-              <a
-                class="study-link"
-                href="https://github.com/brunasrbrito/sigma"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path
-                    d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
-                  />
-                </svg>
-                github.com/brunasrbrito/sigma
-              </a>
-            </div>
-          </div>
-        </div>
+        <h2>Estudos</h2>
+        <ul class="projects">
+          <li>
+            <strong>Sigma</strong>
+            <span class="kind kind--stack">Next.js · NestJS · MySQL</span>
+            <p>
+              Sistema de gestão para uma madeireira, feito para praticar o
+              stack. Código em
+              <a href="https://github.com/brunasrbrito/sigma" rel="noopener"
+                >github.com/brunasrbrito/sigma</a
+              >.
+            </p>
+          </li>
+        </ul>
       </section>
 
-      <!-- FORMAÇÃO -->
       <section class="section" id="resume">
-        <p class="section-kicker">formação &amp; certificações</p>
-        <h2 class="section-title">Currículo acadêmico</h2>
-        <p class="section-sub">
-          Graduações, pós-graduações, MBAs e certificações conquistadas ao longo
-          da trajetória.
-        </p>
+        <h2>Formação</h2>
 
-        <div class="row g-5">
-          <!-- Formação Acadêmica -->
-          <div class="col-12 col-lg-6">
-            <div class="resume-col-title">
-              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
-              Formação acadêmica
+        <ul class="plain">
+          <li>
+            <span class="when">2026 – 2027</span>
+            <div>
+              MBA em Engenharia e Arquitetura de Dados com IA
+              <span class="muted">· XP Educação · em andamento</span>
             </div>
-            <div class="edu-timeline">
-              <div class="edu-item edu-item--active">
-                <div class="edu-degree">
-                  MBA em Engenharia e Arquitetura de Dados com IA
-                  <span class="pill pill--active">cursando</span>
-                </div>
-                <div class="edu-school">XP Educação</div>
-                <div class="edu-period">2026 &minus; 2027</div>
-              </div>
-              <div class="edu-item edu-item--done">
-                <div class="edu-degree">
-                  MBA em Design de Produtos Digitais (UX/UI)
-                  <span class="pill pill--done">concluído</span>
-                </div>
-                <div class="edu-school">Anhanguera Educacional</div>
-                <div class="edu-period">2025</div>
-              </div>
-              <div class="edu-item edu-item--active">
-                <div class="edu-degree">
-                  Bacharelado em Engenharia da Computação
-                  <span class="pill pill--active">cursando</span>
-                </div>
-                <div class="edu-school">UNIVESP</div>
-                <div class="edu-period">2024 &minus; 2029</div>
-              </div>
-              <div class="edu-item">
-                <div class="edu-degree">
-                  MBA em Desenvolvimento de Sistemas Web e Mobile
-                  <span class="pill pill--nc">não concluído</span>
-                </div>
-                <div class="edu-school">UNISAL</div>
-                <div class="edu-period">2014 &minus; 2015</div>
-              </div>
-              <div class="edu-item">
-                <div class="edu-degree">
-                  Análise e Desenvolvimento de Sistemas
-                  <span class="pill pill--nc">não concluído</span>
-                </div>
-                <div class="edu-school">FATEC Guaratinguetá</div>
-                <div class="edu-period">2011 &minus; 2013</div>
-              </div>
-              <div class="edu-item edu-item--done">
-                <div class="edu-degree">
-                  Bacharel em Ciência da Computação
-                  <span class="pill pill--done">concluído</span>
-                </div>
-                <div class="edu-school">UNISAL</div>
-                <div class="edu-period">2008 &minus; 2011</div>
-              </div>
+          </li>
+          <li>
+            <span class="when">2025</span>
+            <div>
+              MBA em Design de Produtos Digitais (UX/UI)
+              <span class="muted">· Anhanguera</span>
             </div>
-          </div>
+          </li>
+          <li>
+            <span class="when">2024 – 2029</span>
+            <div>
+              Bacharelado em Engenharia da Computação
+              <span class="muted">· UNIVESP · em andamento</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2014 – 2015</span>
+            <div>
+              MBA em Desenvolvimento de Sistemas Web e Mobile
+              <span class="muted">· UNISAL · não concluído</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2011 – 2013</span>
+            <div>
+              Análise e Desenvolvimento de Sistemas
+              <span class="muted">· FATEC Guaratinguetá · não concluído</span>
+            </div>
+          </li>
+          <li>
+            <span class="when">2008 – 2011</span>
+            <div>
+              Bacharelado em Ciência da Computação
+              <span class="muted">· UNISAL</span>
+            </div>
+          </li>
+        </ul>
 
-          <!-- Certificações / Voluntariado / Idiomas -->
-          <div class="col-12 col-lg-6">
-            <div class="resume-col-title">
-              <i class="fa-solid fa-medal" aria-hidden="true"></i> Certificações
+        <h3 class="group-title">Certificação</h3>
+        <ul class="plain">
+          <li>
+            <span class="when">2026</span>
+            <div>
+              Scrum Foundation Professional Certification (SFPC)
+              <span class="muted">· CertiProf ·</span>
+              <a
+                href="https://profiles.badgeclaimed.com/user-181006/badges/urn:uuid:5300f631-d4b0-4094-899e-6406dfea5f3e.html"
+                rel="noopener"
+                >credencial</a
+              >
             </div>
+          </li>
+        </ul>
 
-            <div class="d-flex flex-column gap-3">
-              <div class="cert-card">
-                <div class="cert-icon">
-                  <i class="fa-solid fa-medal" aria-hidden="true"></i>
-                </div>
-                <div>
-                  <div class="cert-name">
-                    Scrum Foundation Professional Certification — SFPC&trade;
-                  </div>
-                  <span class="cert-issuer">Certiprof &middot; 2026</span>
-                  <a
-                    href="https://profiles.badgeclaimed.com/user-181006/badges/urn:uuid:5300f631-d4b0-4094-899e-6406dfea5f3e.html"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="cert-issuer"
-                    >Visualizar credencial</a
-                  >
-                </div>
-              </div>
+        <h3 class="group-title">Voluntariado</h3>
+        <ul class="plain">
+          <li>
+            <span class="when">jun – dez 2012</span>
+            <div>
+              Auxiliar
+              <span class="muted"
+                >· Conselho Municipal das Mulheres de Aparecida</span
+              >
             </div>
+          </li>
+        </ul>
 
-            <div class="resume-col-title mt-5">
-              <i class="fa-solid fa-handshake" aria-hidden="true"></i>
-              Voluntariado
-            </div>
-            <div class="volunteer-card">
-              <div class="volunteer-icon">
-                <i class="fa-solid fa-handshake" aria-hidden="true"></i>
-              </div>
-              <div>
-                <div class="volunteer-role">Auxiliar</div>
-                <div class="volunteer-org">
-                  Conselho Municipal das Mulheres de Aparecida
-                </div>
-                <div class="volunteer-period">jun/2012 &minus; dez/2012</div>
-              </div>
-            </div>
-
-            <div class="resume-col-title mt-5">
-              <i class="fa-solid fa-earth-americas" aria-hidden="true"></i>
-              Idiomas
-            </div>
-
-            <div class="lang-card">
-              <div class="lang-flag" aria-label="Brasil">🇧🇷</div>
-              <div>
-                <div class="lang-name">Português</div>
-                <div class="lang-level">Nativo</div>
-              </div>
-              <div class="lang-bar-wrap" aria-label="Nível: 100%">
-                <div class="lang-progress">
-                  <div class="lang-progress-bar" style="width: 100%"></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="lang-card">
-              <div class="lang-flag" aria-label="Estados Unidos">🇺🇸</div>
-              <div>
-                <div class="lang-name">Inglês</div>
-                <div class="lang-level">Intermediário</div>
-              </div>
-              <div class="lang-bar-wrap" aria-label="Nível: 55%">
-                <div class="lang-progress">
-                  <div class="lang-progress-bar" style="width: 55%"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <h3 class="group-title">Idiomas</h3>
+        <p>Português nativo, inglês intermediário.</p>
       </section>
 
-      <footer>
-        &middot;&nbsp; perfil em constante evolução &nbsp;&middot;
+      <section class="section" id="about">
+        <h2>Ferramentas</h2>
+        <dl class="tools">
+          <dt>No dia a dia</dt>
+          <dd>
+            HTML, SCSS, JavaScript, Bootstrap, Materialize, PHP com Laravel,
+            MySQL, WordPress, DataTables, Google Charts, APIs REST
+          </dd>
+          <dt>Em projetos pessoais</dt>
+          <dd>Next.js, NestJS</dd>
+          <dt>Também</dt>
+          <dd>Design de interface e UX, Scrum</dd>
+        </dl>
+      </section>
+
+      <footer class="footer">
+        <p>
+          Bruna Brito, 2026. HTML e SCSS, sem framework —
+          <a
+            href="https://github.com/brunasrbrito/brunasrbrito.github.io"
+            rel="noopener"
+            >código-fonte</a
+          >.
+        </p>
       </footer>
     </main>
 
-    <script src="assets/plugins/bootstrap-5.3.8/js/bootstrap.bundle.min.js"></script>
-    <script type="text/javascript" src="assets/js/main.js"></script>
+    <script src="assets/js/main.js"></script>
   </body>
 </html>
